@@ -13,12 +13,14 @@ http://developer.oanda.com/rest-live-v20/instrument-ep/
 GITHUB Author @philipperemy
 https://github.com/philipperemy/FX-1-Minute-Data/blob/master/download_all_fx_data.py 
 
-https://en.wikipedia.org/wiki/Sortino_ratio> 
+https://en.wikipedia.org/wiki/Sortino_ratio
+> 
 
 Get sources for Forex: 
-    We can add more exchanges to the tickers list which is used throughout the modules.
+We can add more exchanges to the tickers list which is used throughout the modules.
 Note: Most of the tickers are in the {CUR_CUR} format. This snippet needs the "EURUSD" so we need to replace it. Data is stored in a local SQL DB with the bid and ask price. Currently, we use the ask and resample this in the OHLC format. 
-`#https://github.com/philipperemy/FX-1-Minute-Data/blob/master/download_all_fx_data.py GITHUB Author @philipperemy
+
+#https://github.com/philipperemy/FX-1-Minute-Data/blob/master/download_all_fx_data.py GITHUB Author @philipperemy
 from api import download_fx_m1_data, download_fx_m1_data_year
  tickers = ["EUR_USD"]
     for ticker in tickers:
@@ -43,6 +45,7 @@ from api import download_fx_m1_data, download_fx_m1_data_year
                     shutil.move(output_filename, os.path.join(output_folder, output_filename))
                     month += 1
                 year += 1`
+
 > Stock	Ask	Date
 EUR_USD	1.10372	10/11/2019 16:39
 EUR_USD	1.10372	10/11/2019 16:40
